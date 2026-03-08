@@ -1,0 +1,28 @@
+{
+  "name": "intelliaudit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code-native audit command pack for clean, ranked, low-noise code audits.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "check:install": "./scripts/check-install.sh",
+    "verify": "npm run typecheck && npm test && npm run check:install"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude-code",
+    "audit",
+    "developer-tools",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.0"
+  }
+}
